@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Güzel Mermer</title>
+  <style>
+    :root {
+      --primary: #000000;     /* Açık bej */
+      --secondary: #ffffff;   /* Mermer beyazı */
+      --accent:rgb(202, 170, 126);      /* Altın sarısı */
+      --dark: #000000;        /* Siyah-gri */
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background-color: var(--secondary);
+      color: var(--dark);
+    }
+
+    header {
+      background-color: var(--primary);
+      padding: 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 28px;
+      color:rgb(202, 170, 126);
+    }
+
+    nav a {
+      margin-left: 20px;
+      text-decoration: none;
+      color:white;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color:rgb(202, 170, 126);
+    }
+
+    .anasayfa {
+      background-image: url('https://images.unsplash.com/photo-1560185008-cff7b1cb0a2b');
+      background-size: cover;
+      background-position: center;
+      padding: 65px 20px;
+      text-align: center;
+      color: rgb(36, 1, 1);
+    }
+
+    .anasayfa h2 {
+      font-size: 42px;
+      margin-bottom: 10px;
+      text-shadow: 2px 2px 6px #000;
+    }
+
+    .anasayfa p {
+      font-size: 20px;
+      max-width: 600px;
+      margin: auto;
+      text-shadow: 1px 1px 4px #000;
+    }
+
+    .hakkımızda {
+      padding: 50px 20px;
+      text-align: center;
+      color:#000;
+    }
+
+    .hakkımızda h3 {
+      font-size: 28px;
+      margin-bottom: 20px;
+      color:rgb(0, 0, 0);
+    
+    }
+
+    .hakkımızda p {
+      max-width: 600px;
+      margin: auto;
+      font-size: 18px;
+      
+    }
+     .urunler {
+      padding: 50px 20px;
+      text-align: center;
+      color:rgb(0, 0, 0);
+    }
+    .urunler h3 {
+      font-size: 28px;
+      margin-bottom: 20px;
+      color:rgb(0, 0, 0);
+      text-align: center;
+    
+    }
+
+    .urunler p {
+      max-width: 600px;
+      margin: auto;
+      font-size: 18px;
+    }
+    .product-card {
+  text-align: center;
+}
+
+.product-card img {
+  display: block;
+  margin: 0 auto;
+  max-width: 700px;
+  height:auto;
+  border-radius:10px;
+
+}
+
+
+    footer {
+      background-color: var(--dark);
+      color: rgb(0, 0, 0);
+      text-align: center;
+      padding: 20px;
+    }
+
+    @media (max-width: 768px) {
+      .anasayfa h2 {
+        font-size: 28px;
+      }
+      .anasayfa p {
+        font-size: 16px;
+      }
+    }
+     .site-footer {
+  background-color: #000000;
+   padding: 20px 0;
+  text-align: center;
+}
+
+.footer-content {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.footer-links {
+  list-style: none;
+  padding: 0;
+  margin: 10px 0;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.footer-links a {
+  color:white;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.footer-links a:hover {
+  color:rgb(202, 170, 126);
+}
+
+.social-icons {
+  margin-top: 10px;
+}
+
+.social-icons a {
+  color:white;
+  font-size: 20px;
+  margin: 0 10px;
+  transition: color 0.3s;
+}
+
+.social-icons a:hover {
+  color:rgb(202, 170, 126);
+}
+
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Güzel Mermer</h1>
+  <nav>
+  <a href="#anasayfa">Anasayfa</a>
+  <a href="#urunler">Ürünler</a>
+  <a href="#hakkimizda">Hakkımızda</a>
+  <a href="#iletisim">İletişim</a>
+</nav>
+
+  </header>
+<section id="anasayfa" class="anasayfa"></section>
+
+  <section class="anasayfa">
+    <h2>Doğanın Zarafetini Taşa Dönüştürüyoruz</h2>
+    <p>En kaliteli mermerleri doğadan alıyor, modern teknoloji ile işleyip projelerinize hayat veriyoruz.</p>
+  </section>
+
+
+    <section class="urunler" style="background-color:white; color: rgb(0, 0, 0);">
+    <h3>Ürünlerimiz</h3>
+    <p>Mermer, Traverten, Granit, Oniks... Farklı renk ve desen seçenekleriyle size özel çözümler sunuyoruz.</p>
+    </section>  <section id="urunler" class="urunler"></section>
+  <div class="product-grid">
+    <div class="product-card">
+      <img src="https://tse1.mm.bing.net/th/id/OIP.9WucEJgPffSEg99NCHOVgwHaFz?w=730&h=572&rs=1&pid=ImgDetMain&o=7&rm=3" 
+     width="700" height="500" alt="Beyaz Mermer">
+      <h4>Beyaz Mermer</h4>
+    </div>
+    <div class="product-card">
+      <img src="https://tasduvarpanelleri.com/wp-content/uploads/2020/05/Denizli-Do%C4%9Fal-Traverten-Kaplama-Mermerleri-m2-Fiyatlar%C4%B1.jpg"
+      width="700" height="500" alt="Traverten">
+      <h4>Traverten</h4>
+    </div>
+    <div class="product-card">
+      <img src="https://aykocgranitmermer.com/static/urunler/granit/mutfak-tezgahi-granit-cesitleri/blue-star-mutfak-tezgahi-granit-14.jpg"
+       alt="Granit" width="700" height="500">
+      <h4>Granit</h4>
+    </div>
+    <div class="product-card">
+      <img src="https://tse4.mm.bing.net/th/id/OIP.rmEKpnml_VBBNzSo6jvFlQHaJn?w=730&h=948&rs=1&pid=ImgDetMain&o=7&rm=3"
+      width="700" height="500" alt="Oniks">
+      <h4>Oniks</h4>
+
+  </section>
+  <section id="hakkimizda" class="hakkımızda"></section>
+  <section id="hakkımızda" class="hakkımızda" >
+    <h3>Hakkımızda</h3>
+    <p>Güzel Mermer, 25 yıllık deneyimiyle Türkiye’nin önde gelen doğal taş üreticilerindendir. Kalite ve estetik bizim işimiz.
+    </p>
+  </section>
+
+<section id="iletisim" class="iletisim"></section>
+<section id="iletisim" class="iletisim" style="background-color: var(--secondary);">
+  <h2>Bizimle İletişime Geçin</h2>
+  <p style="max-width: 600px; margin: auto; font-size: 18px;">
+    Mermer projeleriniz için teklif almak veya detaylı bilgi edinmek istiyorsanız, bizimle iletişime geçin.
+  </p>
+</section>
+
+  <div style="max-width: 600px; margin: 40px auto 0;">
+    <form style="display: flex; flex-direction: column; gap: 15px;">
+      <input type="text" placeholder="Adınız Soyadınız" required style="padding: 10px; border: 1px solid #ccc; border-radius: 5px;">
+      <input type="email" placeholder="E-posta Adresiniz" required style="padding: 10px; border: 1px solid #ccc; border-radius: 5px;">
+      <textarea placeholder="Mesajınız" rows="5" required style="padding: 10px; border: 1px solid #ccc; border-radius: 5px;"></textarea>
+      <button type="submit" style="background-color: var(--accent); color: white; padding: 12px; border: none; border-radius: 5px; cursor: pointer;">
+        Gönder
+      </button>
+    </form>
+  </div>
+  
+
+
+
+
+  <div style="margin-top: 40px; font-size: 16px;">
+    <p><strong>Telefon:</strong> +90 312 000 00 00</p>
+    <p><strong>E-posta:</strong> info@guzelmermer.com</p>
+    <p><strong>Adres:</strong> Organize Sanayi Bölgesi, Burdur, Bucak, Türkiye</p>
+  </div>
+</section>
+
+  
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<footer class="site-footer">
+  <div class="footer-content">
+   
+    <ul class="footer-links">
+      <li><a href="#hakkımızda">Hakkımızda</a></li>
+      <li><a href="#iletisim">İletişim</a></li>
+      <li><a href="#">Gizlilik Politikası</a></li>
+    </ul>
+
+    <div class="social-icons">
+      <a href="https://www.facebook.com/" target="_blank"><i class="fab fa-facebook-f"></i></a>
+      <a href="https://www.instagram.com/" target="_blank"><i class="fab fa-instagram"></i></a>
+      <a href="https://www.linkedin.com/in/tugce-akg%C3%BCl-21792036b/" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+      <a href="https://web.whatsapp.com/" target="_blank"><i class="fab fa-whatsapp"></i></a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
